@@ -34,6 +34,8 @@ My research interests lie in 3D computer vision, particularly 3D understanding, 
 
 Xuweiyi Chen\*, <span class="me">Jin Yao</span>\*, Linzhan Mou\*, Lei Gong\*, Di Liu, Cheng Zhang, Ziqiao Ma, Sihan Xu, Adam W. Harley, Shengyi Qian, Zezhou Cheng
 
+[arXiv](https://arxiv.org/abs/2611.34943) <span class="sep">|</span> [Project Page](https://agentap.cs.virginia.edu/) <span class="sep">|</span> [Code](https://github.com/UVA-Computer-Vision-Lab/agentap) <a class="github-stars" data-github-stars="UVA-Computer-Vision-Lab/agentap" href="https://github.com/UVA-Computer-Vision-Lab/agentap/stargazers" aria-label="Loading GitHub stars for agentap"><span class="github-stars__label"><i class="fab fa-github" aria-hidden="true"></i>stars</span><span class="github-stars__count" aria-live="polite">…</span></a>
+
 </div>
 </div>
 
@@ -45,7 +47,7 @@ Xuweiyi Chen\*, <span class="me">Jin Yao</span>\*, Linzhan Mou\*, Lei Gong\*, Di
 
 Hao Gu\*, <span class="me">Jin Yao</span>\*, Zezhou Cheng
 
-[arXiv](https://arxiv.org/abs/2611.12875) <span class="sep">|</span> [Project Page](https://uva-computer-vision-lab.github.io/click3r/) <span class="sep">|</span> [Code](https://github.com/UVA-Computer-Vision-Lab/click3r)
+[arXiv](https://arxiv.org/abs/2611.12875) <span class="sep">|</span> [Project Page](https://uva-computer-vision-lab.github.io/click3r/) <span class="sep">|</span> [Code](https://github.com/UVA-Computer-Vision-Lab/click3r) <a class="github-stars" data-github-stars="UVA-Computer-Vision-Lab/click3r" href="https://github.com/UVA-Computer-Vision-Lab/click3r/stargazers" aria-label="Loading GitHub stars for click3r"><span class="github-stars__label"><i class="fab fa-github" aria-hidden="true"></i>stars</span><span class="github-stars__count" aria-live="polite">…</span></a>
 
 </div>
 </div>
